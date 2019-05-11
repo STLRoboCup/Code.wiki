@@ -8,4 +8,4 @@ Raspberry Pi 3 Model B - 1GB RAM, Broadcom BCM2837 64bit CPU
 21 IN pin 40 : Left tacho
 
 **I2C**  
-0x60 - 0x80 : Motor HAT
+0x60 : Motor HAT
